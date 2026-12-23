@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-22T16:45:02+05:30",
+  "updated_at": "2026-12-23T16:45:06+05:30",
   "top_demanded_skills": [
     {
       "skill": "Python",
-      "mentions": 213
+      "mentions": 220
     },
     {
       "skill": "SQL",
-      "mentions": 142
-    },
-    {
-      "skill": "Docker",
-      "mentions": 139
+      "mentions": 149
     },
     {
       "skill": "FastAPI",
-      "mentions": 138
+      "mentions": 145
+    },
+    {
+      "skill": "Docker",
+      "mentions": 145
     },
     {
       "skill": "PostgreSQL",
-      "mentions": 128
-    },
-    {
-      "skill": "Machine Learning",
-      "mentions": 79
+      "mentions": 134
     },
     {
       "skill": "Generative AI",
-      "mentions": 77
+      "mentions": 81
+    },
+    {
+      "skill": "Machine Learning",
+      "mentions": 80
     },
     {
       "skill": "Deep Learning",
-      "mentions": 77
+      "mentions": 79
     },
     {
-      "skill": "ETL",
-      "mentions": 66
-    },
-    {
-      "skill": "RESTful APIs",
-      "mentions": 66
+      "skill": "Snowflake",
+      "mentions": 68
     },
     {
       "skill": "Data Science",
-      "mentions": 65
+      "mentions": 67
     },
     {
       "skill": "Pandas",
-      "mentions": 64
+      "mentions": 67
+    },
+    {
+      "skill": "ETL",
+      "mentions": 67
     }
   ]
 }
