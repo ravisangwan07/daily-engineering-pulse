@@ -9,17 +9,17 @@ Consistent daily Python backend & AI/ML practice implementations, system design 
 | Skill | JD Mentions |
 | :--- | :---: |
 | `Python` | 231 |
-| `SQL` | 159 |
-| `FastAPI` | 152 |
-| `Docker` | 152 |
-| `PostgreSQL` | 144 |
-| `Generative AI` | 85 |
-| `Machine Learning` | 85 |
-| `Deep Learning` | 85 |
-| `Snowflake` | 76 |
-| `Data Science` | 75 |
-| `Pandas` | 75 |
-| `ETL` | 75 |
+| `SQL` | 162 |
+| `FastAPI` | 153 |
+| `Docker` | 153 |
+| `PostgreSQL` | 146 |
+| `Generative AI` | 84 |
+| `Machine Learning` | 84 |
+| `Deep Learning` | 84 |
+| `Snowflake` | 78 |
+| `Data Science` | 77 |
+| `Pandas` | 77 |
+| `ETL` | 77 |
 
 ## Recent Daily Activity
 | Date | Slot | Type | Artifact | Topic |
@@ -35,4 +35,3 @@ Consistent daily Python backend & AI/ML practice implementations, system design 
 | 2026-12-18 | `afternoon` | notes+metrics | `notes/2026-12-18_structured_outputs_pydantic_gemini.md` | structured_outputs_pydantic_gemini |
 | 2026-12-18 | `morning` | practice | `practice/2026-12-18_rag_cosine_similarity_retriever.py` | rag_cosine_similarity_retriever |
 | 2026-12-17 | `afternoon` | notes+metrics | `notes/2026-12-17_preventing_n_plus_1_and_connection_exhaustion.md` | preventing_n_plus_1_and_connection_exhaustion |
-| 2026-12-17 | `morning` | practice | `practice/2026-12-17_rag_cosine_similarity_retriever.py` | rag_cosine_similarity_retriever |
