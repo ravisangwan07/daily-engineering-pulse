@@ -2,23 +2,23 @@
 
 Consistent daily Python backend & AI/ML practice implementations, system design notes, and anonymized job-market skill telemetry.
 
-- **Last Updated (IST):** `2026-12-25`
+- **Last Updated (IST):** `2026-12-26`
 - **Logged Pushes:** `14`
 
 ## Live Market Demanded Skills (Anonymized Aggregate)
 | Skill | JD Mentions |
 | :--- | :---: |
-| `Python` | 231 |
-| `SQL` | 162 |
-| `FastAPI` | 153 |
-| `Docker` | 153 |
-| `PostgreSQL` | 146 |
-| `Generative AI` | 84 |
-| `Machine Learning` | 84 |
-| `Deep Learning` | 84 |
-| `Snowflake` | 78 |
-| `Data Science` | 77 |
+| `Python` | 237 |
+| `SQL` | 163 |
+| `FastAPI` | 154 |
+| `Docker` | 154 |
+| `PostgreSQL` | 147 |
+| `Generative AI` | 88 |
+| `Machine Learning` | 87 |
+| `Deep Learning` | 85 |
+| `Data Science` | 78 |
 | `Pandas` | 77 |
+| `Snowflake` | 77 |
 | `ETL` | 77 |
 
 ## Recent Daily Activity
@@ -34,4 +34,3 @@ Consistent daily Python backend & AI/ML practice implementations, system design 
 | 2026-12-21 | `morning` | practice | `practice/2026-12-21_write_ahead_log.py` | write_ahead_log |
 | 2026-12-18 | `afternoon` | notes+metrics | `notes/2026-12-18_structured_outputs_pydantic_gemini.md` | structured_outputs_pydantic_gemini |
 | 2026-12-18 | `morning` | practice | `practice/2026-12-18_rag_cosine_similarity_retriever.py` | rag_cosine_similarity_retriever |
-| 2026-12-17 | `afternoon` | notes+metrics | `notes/2026-12-17_preventing_n_plus_1_and_connection_exhaustion.md` | preventing_n_plus_1_and_connection_exhaustion |
