@@ -2,24 +2,24 @@
 
 Consistent daily Python backend & AI/ML practice implementations, system design notes, and anonymized job-market skill telemetry.
 
-- **Last Updated (IST):** `2026-12-27`
+- **Last Updated (IST):** `2026-12-28`
 - **Logged Pushes:** `16`
 
 ## Live Market Demanded Skills (Anonymized Aggregate)
 | Skill | JD Mentions |
 | :--- | :---: |
-| `Python` | 237 |
-| `SQL` | 163 |
-| `FastAPI` | 154 |
-| `Docker` | 154 |
+| `Python` | 239 |
+| `SQL` | 164 |
+| `FastAPI` | 155 |
+| `Docker` | 155 |
 | `PostgreSQL` | 147 |
-| `Generative AI` | 88 |
 | `Machine Learning` | 87 |
+| `Generative AI` | 85 |
 | `Deep Learning` | 85 |
-| `Data Science` | 78 |
-| `Pandas` | 77 |
-| `Snowflake` | 77 |
-| `ETL` | 77 |
+| `Pandas` | 78 |
+| `ETL` | 78 |
+| `Data Science` | 76 |
+| `Snowflake` | 76 |
 
 ## Recent Daily Activity
 | Date | Slot | Type | Artifact | Topic |
@@ -33,4 +33,3 @@ Consistent daily Python backend & AI/ML practice implementations, system design 
 | 2026-12-22 | `afternoon` | notes+metrics | `notes/2026-12-22_idempotent_webhook_consumers_fastapi_postgresql.md` | idempotent_webhook_consumers_fastapi_postgresql |
 | 2026-12-22 | `morning` | practice | `practice/2026-12-22_matrix_spiral_traversal.py` | matrix_spiral_traversal |
 | 2026-12-21 | `afternoon` | notes+metrics | `notes/2026-12-21_handling_llm_rate_limits_cascades_circuit_breake.md` | handling_llm_rate_limits_cascades_circuit_breake |
-| 2026-12-21 | `morning` | practice | `practice/2026-12-21_write_ahead_log.py` | write_ahead_log |
