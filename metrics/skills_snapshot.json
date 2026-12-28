@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T20:58:33+05:30",
+  "updated_at": "2026-12-28T16:45:05+05:30",
   "top_demanded_skills": [
     {
       "skill": "Python",
-      "mentions": 237
+      "mentions": 239
     },
     {
       "skill": "SQL",
@@ -23,7 +23,7 @@
     },
     {
       "skill": "Generative AI",
-      "mentions": 88
+      "mentions": 89
     },
     {
       "skill": "Machine Learning",
@@ -31,7 +31,7 @@
     },
     {
       "skill": "Deep Learning",
-      "mentions": 85
+      "mentions": 86
     },
     {
       "skill": "Data Science",
