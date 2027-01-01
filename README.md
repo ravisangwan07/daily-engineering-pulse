@@ -3,27 +3,28 @@
 Consistent daily Python backend & AI/ML practice implementations, system design notes, and anonymized job-market skill telemetry.
 
 - **Last Updated (IST):** `2027-01-01`
-- **Logged Pushes:** `24`
+- **Logged Pushes:** `25`
 
 ## Live Market Demanded Skills (Anonymized Aggregate)
 | Skill | JD Mentions |
 | :--- | :---: |
-| `Python` | 261 |
-| `SQL` | 180 |
-| `FastAPI` | 169 |
-| `Docker` | 169 |
-| `PostgreSQL` | 161 |
-| `Machine Learning` | 94 |
-| `Generative AI` | 93 |
-| `Deep Learning` | 91 |
-| `ETL` | 85 |
-| `Data Science` | 84 |
-| `Pandas` | 83 |
-| `Snowflake` | 83 |
+| `Python` | 265 |
+| `SQL` | 181 |
+| `FastAPI` | 171 |
+| `Docker` | 171 |
+| `PostgreSQL` | 164 |
+| `Machine Learning` | 98 |
+| `Generative AI` | 94 |
+| `Deep Learning` | 93 |
+| `ETL` | 86 |
+| `Data Science` | 85 |
+| `Pandas` | 85 |
+| `Snowflake` | 85 |
 
 ## Recent Daily Activity
 | Date | Slot | Type | Artifact | Topic |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | `morning` | practice | `practice/2027-01-01_bloom_filter_membership.py` | bloom_filter_membership |
 | 2026-12-31 | `afternoon` | notes+metrics | `notes/2026-12-31_postgresql_indexing_job_queues.md` | postgresql_indexing_job_queues |
 | 2026-12-31 | `morning` | practice | `practice/2026-12-31_two_sum_k_sum_patterns.py` | two_sum_k_sum_patterns |
 | 2026-12-30 | `afternoon` | notes+metrics | `notes/2026-12-30_rag_hybrid_retrieval_optimization.md` | rag_hybrid_retrieval_optimization |
