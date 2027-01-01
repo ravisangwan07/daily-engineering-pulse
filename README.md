@@ -2,14 +2,14 @@
 
 Consistent daily Python backend & AI/ML practice implementations, system design notes, and anonymized job-market skill telemetry.
 
-- **Last Updated (IST):** `2026-12-31`
-- **Logged Pushes:** `23`
+- **Last Updated (IST):** `2027-01-01`
+- **Logged Pushes:** `24`
 
 ## Live Market Demanded Skills (Anonymized Aggregate)
 | Skill | JD Mentions |
 | :--- | :---: |
-| `Python` | 260 |
-| `SQL` | 178 |
+| `Python` | 261 |
+| `SQL` | 180 |
 | `FastAPI` | 169 |
 | `Docker` | 169 |
 | `PostgreSQL` | 161 |
@@ -24,6 +24,7 @@ Consistent daily Python backend & AI/ML practice implementations, system design 
 ## Recent Daily Activity
 | Date | Slot | Type | Artifact | Topic |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-31 | `afternoon` | notes+metrics | `notes/2026-12-31_postgresql_indexing_job_queues.md` | postgresql_indexing_job_queues |
 | 2026-12-31 | `morning` | practice | `practice/2026-12-31_two_sum_k_sum_patterns.py` | two_sum_k_sum_patterns |
 | 2026-12-30 | `afternoon` | notes+metrics | `notes/2026-12-30_rag_hybrid_retrieval_optimization.md` | rag_hybrid_retrieval_optimization |
 | 2026-12-30 | `morning` | practice | `practice/2026-12-30_asyncio_bounded_worker_pool.py` | asyncio_bounded_worker_pool |
